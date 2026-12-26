@@ -1,6 +1,8 @@
 # what else
 
-a small page that shows what else the price of a new phone (or any big purchase in india) could be. it lives at whatelse.ritendn.com and is made by [@ritendn](https://ritendn.com).
+live at https://whatelse.ritendn.com
+
+a small page that shows what else the price of a new phone (or any big purchase in india) could be. it is made by [@ritendn](https://ritendn.com).
 
 it's plain html. there is nothing to build or install. a push to `main` updates the live site.
 
