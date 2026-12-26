@@ -1,0 +1,12 @@
+{
+  // Cloudflare Worker that serves the static page in ./site
+  "name": "whatelse",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": false,
+  "assets": {
+    "directory": "./site"
+  },
+  "routes": [
+    { "pattern": "whatelse.ritendn.com", "custom_domain": true }
+  ]
+}
